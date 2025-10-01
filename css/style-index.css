@@ -1,0 +1,590 @@
+body {
+    margin: 0;
+}
+
+a {
+    color: #c69c6d;
+    text-decoration: none;
+}
+
+.index-page-main {
+    background-image: url(/omg-2/coffee-cup_3200x.webp);
+    background-repeat: no-repeat;
+    height: 40rem;
+    background-size: cover;
+    color: white;
+}
+
+.h-navbar-mob {
+    display: none;
+}
+
+.h-navbar {
+    display: flex;
+    justify-content: space-around;
+    align-items: baseline;
+    margin: 0 1rem 0 1rem;
+
+}
+
+.menoo {
+    padding: 0 1rem;
+    text-decoration: none;
+    color: white;
+}
+
+.blogM {
+    padding-right: 10rem;
+}
+
+.carcter {
+    padding: 0 1rem;
+
+}
+
+.subject {
+    text-align: center;
+}
+
+.CAHPOP {
+    margin-top: 7rem;
+    color: #c69c6d;
+}
+
+.QUALITY {
+    text-align: center;
+    font-size: 4.5rem;
+    font-family: Georgia Pro Light;
+    color: black;
+    margin: 0;
+}
+
+.lor {
+    color: #c69c6d;
+}
+
+.di-dokmeh {
+    display: flex;
+    justify-content: center;
+}
+
+.dokmeh {
+    margin: 1rem;
+    padding: 20px 41px 20px 41px;
+    background-color: #c69c6d;
+    border-radius: 7px;
+    color: white;
+}
+
+.QUALITY-mob {
+    display: none;
+}
+
+.icons {
+    display: none;
+}
+
+.brs {
+    display: none;
+}
+
+/* section infor */
+.infor {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 1rem;
+}
+
+/* .di-imgs-infor{
+} */
+.imgs-info {
+    padding: 2rem;
+    width: 25rem;
+    height: 25rem;
+}
+
+.box-te-info {
+    background-image: url(/omg-2/ill/doneh-2Asset\ 10.png);
+    background-repeat: no-repeat;
+    background-position-y: top;
+    background-position-x: left;
+    padding: 2.5rem;
+    margin: 7rem 0.5rem 0.5rem 0.5rem;
+    font-size: 1.4rem;
+    border: 2px dashed rgba(57, 20, 3, 0.94);
+    border-radius: 2px;
+}
+
+.larg {
+    font-size: 2.5rem;
+    color: black;
+    margin: 0.5rem 1rem;
+    background-image: url(/omg-2/ill/doneh-1Asset\ 7.png);
+}
+
+.WHOLESALE {
+    background-color: #c69c6d;
+    color: white;
+    padding: 0.5rem;
+    /* background-image: url(/omg-2/ill/doneh-1Asset\ 7.png); */
+    background-repeat: repeat-x;
+    background-position-y: bottom;
+
+}
+
+.subj-whole {
+    text-align: center;
+    margin: 0.5rem;
+}
+
+.di-baste-whole-1,
+.di-baste-whole-2 {
+    display: flex;
+    justify-content: space-evenly;
+    padding: 1.5rem;
+    margin: 0.5rem 1rem;
+    align-items: center;
+}
+
+.tex-r-a {
+    text-align: center;
+    font-family: Comic Sans MS;
+}
+
+.p-sub {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: black;
+    font-family: Georgia Pro Light;
+}
+
+.baste-whole-1,
+.baste-whole-2 {
+    width: 24rem;
+    height: 14rem;
+    margin: 1rem;
+    border-radius: 3px;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.baste-whole-1 {
+    background-image: url(/omg-2/Rubstu.png);
+}
+
+.baste-whole-2 {
+    background-image: url(/omg-2/1520184812870.jfif);
+}
+
+.di-dokme-goshop {
+    display: flex;
+    justify-content: center;
+    background-image: url(/omg-2/ill/doneh-1Asset\ 7.png);
+}
+
+.dokme-goshop {
+    padding: 0.5rem 5rem;
+    font-size: 3rem;
+    font-family: Georgia Pro Light;
+    margin: 0.5rem;
+    background-color: black;
+    color: #c69c6d;
+    border: none;
+    border-radius: 8px 0 8px 0;
+
+}
+
+.im-top-cof {
+    margin: 3rem;
+}
+
+.articles {
+    margin: 4rem 0;
+}
+
+.di-articles {
+    display: flex;
+    justify-content: space-around;
+    border-bottom: 2px dashed #c69c6d;
+    border-top: 2px dashed #c69c6d;
+    margin: 0.5rem;
+    padding: 1rem;
+    border-radius: 10px;
+}
+
+.subj-arti {
+    text-align: center;
+    font-size: 3rem;
+
+}
+
+.im-bloges {
+    width: 17rem;
+}
+
+footer {
+    background-color: #c69c6d;
+    padding: 0;
+    margin: 0;
+    text-align: center;
+}
+
+.foot {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.foot-dis {
+    margin: inherit;
+    text-align: center;
+}
+
+.h-foot {
+    font-size: 1.5rem;
+    margin: 1rem;
+    padding: 1rem;
+
+}
+
+/* .calls{ */
+   .fs-ic{
+    padding: 1rem;
+    color: white;
+    margin: 0.5rem;
+   }
+
+
+.ui-foo{
+font-size: 2rem;
+ display: flex;
+ justify-content: center;
+}
+
+ .h-spans-foot {
+    color: white;
+    font-size: 1rem;
+    margin-top: 1.5rem;
+    list-style-type: none;
+    text-align: center;
+}
+
+
+
+.Arms-p {
+    font-size: 1.5rem;
+}
+
+
+
+
+/* media tablet */
+@media screen and (max-width:900px) {
+    .index-page-main {
+        background-image: url(/omg-2/coffee-cup_3200x.webp);
+        height: 36rem;
+        background-size: cover;
+    }
+
+    .h-navbar {
+        justify-content: center;
+    }
+
+    .blogM {
+        padding: 0;
+    }
+
+    .carcter {
+        padding: 0 0.5rem;
+    }
+
+    .menoo {
+        padding: 0 0.5rem;
+    }
+
+    .esafeh {
+        display: none;
+    }
+
+    .QUALITY {
+        font-size: 2.5rem;
+    }
+
+    .lor {
+        display: none;
+    }
+
+    .dokmeh {
+        padding: 15px 37px 15px 37px;
+        margin-top: 2rem;
+    }
+
+    .brs {
+        display: none;
+    }
+
+    .infor {
+        /* display: inline; */
+        margin-top: 0.5rem;
+    }
+
+    .di-imgs-infor {
+        display: flex;
+        justify-content: center;
+
+    }
+
+    .imgs-info {
+        width: 15rem;
+        height: 15rem;
+        padding: 0.5rem;
+    }
+
+    .box-te-info {
+        margin: 0.5rem;
+    }
+
+    .baste-whole-1,
+    .baste-whole-2 {
+        border-radius: 0;
+        height: 8rem;
+        background-repeat: no-repeat;
+        background-size: cover;
+        padding: 2.5rem;
+        border: none;
+    }
+
+    .baste-whole-1 {
+        background-image: url(/omg-2/قالب-سایت-شاخص-1.webp);
+        width: 14rem;
+    }
+
+    .baste-whole-2 {
+        width: 17rem;
+        background-position: center;
+    }
+
+    .di-baste-whole-1,
+    .di-baste-whole-2 {
+        align-items: self-end;
+    }
+
+    .im-bloges {
+        width: 10rem;
+    }
+
+    .foot {
+        display: block;
+        text-align: center;
+    }
+
+    .shop {
+        display: inline-block;
+        padding: 1rem 4rem;
+    }
+    .calls{
+        display: ruby;
+    }
+}
+
+
+
+/* media mobile */
+@media screen and (max-width:600px) {
+    .index-page-main {
+        background-position: bottom;
+        /* background-image: url(/omg-2/coffee-pour-photo.jpg); */
+        /* background-image: url(/omg-2/cyril-saulnier-mpSMThAU4OY-unsplash-scaled.jpg); */
+        background-size: cover;
+        background-image: url(/omg-2/coffee-cup_3200x.webp);
+        width: 100%;
+        /* height: 20rem; */
+
+    }
+
+
+    .icons {
+        display: inline-block;
+        padding: 2rem;
+        width: 14rem;
+    }
+
+    .di-icons {
+        display: flex;
+        justify-content: center;
+    }
+
+    .ic-phone {
+        padding: 0 1rem;
+    }
+
+    /* .h-navbar {
+        display: none;
+    } */
+    .carcter {
+        display: none;
+    }
+
+    .h-navbar-mob {
+        /* display: flex;
+        justify-content: center;
+        padding: 0.5rem 0;
+        background-color: rgba(81, 51, 37, 0.9); */
+        display: none
+    }
+
+    .menoo-mob {
+        color: white;
+        padding: 0.5rem;
+    }
+
+    .fa::before {
+        padding: 0 0.5rem
+    }
+
+    .h-navbar {
+        display: none;
+    }
+
+    .esafeh {
+        display: contents;
+    }
+
+    .menoo {
+        text-decoration: none;
+        color: white;
+        padding: 0.5rem;
+
+    }
+
+    .blogM {
+        padding-right: 0;
+    }
+
+    .subject {
+        display: none;
+    }
+
+    .di-dokmeh {
+        display: none;
+    }
+
+    .fa-home {
+        font-size: 2rem;
+        color: white;
+    }
+
+    .QUALITY-mob {
+        display: none;
+    }
+
+
+
+    .by {
+        font-size: 1rem;
+        color: white;
+        display: contents;
+    }
+
+    .brs {
+        display: block;
+    }
+
+    .infor {
+        display: inline;
+        margin-top: 0.5rem;
+    }
+
+    .di-imgs-infor {
+        display: flex;
+        justify-content: center;
+
+    }
+
+    .imgs-info {
+        width: 15rem;
+        height: 15rem;
+        padding: 0.5rem;
+    }
+
+    .box-te-info {
+        margin: 1.5rem 0.5rem;
+    }
+
+    .larg {
+        font-size: 1.5rem;
+    }
+
+    .baste-whole-1,
+    .baste-whole-2 {
+        height: 5.2rem;
+        background-repeat: no-repeat;
+        background-size: cover;
+        margin: 4px;
+        border: none;
+        border-radius: 0;
+    }
+
+    .baste-whole-1 {
+        background-image: url(/omg-2/قالب-سایت-شاخص-1.webp);
+        width: 14rem;
+
+    }
+
+    .baste-whole-2 {
+        background-image: url(/omg-2/a-images.jfif);
+        width: 20rem;
+        background-position: inherit;
+    }
+
+    .di-baste-whole-1,
+    .di-baste-whole-2 {
+        padding: 0.5rem;
+        margin: 0;
+        align-items: center;
+    }
+
+    .dokme-goshop {
+        padding: 12px 5rem;
+        font-size: 1.7rem;
+    }
+
+    .di-articles {
+        display: block;
+    }
+
+    .im-bloges {
+        width: 16rem;
+        margin: 0.5rem;
+    }
+
+    .di-articles {
+        display: grid;
+    }
+
+    .space {
+        display: none;
+    }
+
+    footer {
+        background-image: url(/omg-2/ill/doneh-1Asset\ 7.png);
+        text-align: center;
+    }
+
+    .foot {
+        display: inline;
+    }
+   .fs-ic{
+    padding: 0.5rem;
+    margin: 0.3rem;
+   }
+
+    /* .none-mob {
+        display: none;
+    } */
+.calls{display: ruby;}
+    .Arms {
+        display: none;
+    }
+}

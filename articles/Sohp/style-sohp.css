@@ -1,0 +1,47 @@
+body{
+    background-color: #c69c6d;
+    margin: 0;
+    /* background-image: url(/omg-2/ill/m3Asset\ 3.png); */
+}
+.icon{
+    margin: 0;
+    padding: 0.5rem;
+    border-radius: 0 0 4rem 4rem;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #ffffffc9;
+    font-family: Comic Sans MS;
+    color: #c69c6d;
+}
+.back-home{
+    font-size: 2rem;
+    color: #c69c6d;
+    text-decoration: none;
+}
+.he-fas{
+    padding: 1rem;
+}
+/* main{
+    background-image: url(/omg-2/ill/doneh-1Asset\ 7.png);
+    background-repeat:space;
+    background-clip: content-box;
+    padding: 1rem 0;
+    margin: 0 1rem;
+
+}
+.list-sohp-lin1{
+    display: flex;
+    justify-content: space-around;
+}
+.img-product{
+    width:10rem ;
+    height:10rem ;
+    display: block;
+    margin: 0.5rem;
+}
+.product-shop{
+    border: 1rem solid white;
+    border-radius: 0.5rem;
+    background-color: white;
+} */
